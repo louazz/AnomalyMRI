@@ -1,0 +1,25 @@
+{
+ "model": "dae",
+ "loss": "l2",
+ "noise_res": 16,
+ "noise_std": 0.2,
+ "channels": [
+  32,
+  64,
+  128,
+  256
+ ],
+ "processed_dir": "/home/louai/brain_mri/unsupervised_mri/data/processed_nyul",
+ "lr": 0.0001,
+ "batch_size": 32,
+ "epochs": 100,
+ "patience": 10,
+ "amp": true,
+ "tensorboard": true,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "seed": 0
+}

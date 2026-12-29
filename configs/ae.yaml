@@ -1,0 +1,13 @@
+model: ae
+latent_channels: 8      # 16x16x8 spatial bottleneck (2048 values for a 16384-px image)
+loss: l1
+channels: [32, 64, 128, 256]
+
+processed_dir: data/processed_nyul   # Nyul-standardised (see configs/preprocess.yaml)
+lr: 1.0e-4
+batch_size: 32
+epochs: 100
+patience: 10            # early stopping on IXI-val reconstruction loss
+amp: true
+tensorboard: true
+seeds: [0, 1, 2]

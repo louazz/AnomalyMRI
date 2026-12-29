@@ -1,0 +1,14 @@
+model: dae      # U-Net WITH skips, coarse-noise denoising (Kascenas et al., MIDL 2022)
+loss: l2               # as in the original paper
+noise_res: 16
+noise_std: 0.2
+channels: [32, 64, 128, 256]
+
+processed_dir: data/processed_nyul   # Nyul-standardised (see configs/preprocess.yaml)
+lr: 1.0e-4
+batch_size: 32
+epochs: 100
+patience: 10            # early stopping on IXI-val reconstruction loss
+amp: true
+tensorboard: true
+seeds: [0, 1, 2]

@@ -1,0 +1,4 @@
+model,n_seeds,auroc_mean,auroc_std,auprc_mean,auprc_std,dice_best_mean,dice_best_std,dice_best_subj_mean,dice_best_subj_std,dice_unsup_mean,dice_unsup_std,dice_unsup_subj_mean,dice_unsup_subj_std,fp_pct_ixi_test_unsup_mean,fp_pct_ixi_test_unsup_std,thr_best_mean,thr_best_std,thr_unsup_mean,thr_unsup_std,best_epoch_mean,best_epoch_std
+ae,1,0.6942,,0.1765,,0.2355,,0.2267,,0.1770,,0.1477,,1.1058,,0.0312,,0.0699,,94.0000,
+vae,1,0.6910,,0.1848,,0.2376,,0.2241,,0.1816,,0.1442,,1.0504,,0.0385,,0.0757,,99.0000,
+dae,1,0.9024,,0.6951,,0.6390,,0.6099,,0.4835,,0.4688,,0.9498,,0.1154,,0.0669,,95.0000,

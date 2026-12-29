@@ -1,0 +1,5 @@
+{
+ "best_epoch": 99,
+ "best_val_recon": 0.008898763518140774,
+ "epochs_run": 100
+}

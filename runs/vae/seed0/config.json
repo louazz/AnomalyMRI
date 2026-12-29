@@ -1,0 +1,25 @@
+{
+ "model": "vae",
+ "latent_channels": 8,
+ "loss": "l1",
+ "beta": 0.001,
+ "channels": [
+  32,
+  64,
+  128,
+  256
+ ],
+ "processed_dir": "/home/louai/brain_mri/unsupervised_mri/data/processed_nyul",
+ "lr": 0.0001,
+ "batch_size": 32,
+ "epochs": 100,
+ "patience": 10,
+ "amp": true,
+ "tensorboard": true,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "seed": 0
+}

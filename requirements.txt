@@ -1,0 +1,22 @@
+# Unsupervised anomaly detection in brain MRI (AE / VAE / coarse-noise DAE)
+# Tested with Python 3.13, CUDA 11.8 wheels, driver 580, RTX 3050 4 GB.
+#
+# Install (torch + torchvision MUST come from the same CUDA index, otherwise HD-BET fails
+# with "operator torchvision::nms does not exist"):
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.7.1+cu118
+torchvision==0.22.1+cu118
+
+numpy>=2.0
+scipy>=1.12
+scikit-learn>=1.5
+pandas>=2.2
+pyyaml>=6
+matplotlib>=3.8
+nibabel>=5.2
+tensorboard>=2.15
+pytest>=8
+
+# Preprocessing
+antspyx==0.6.3          # rigid + affine registration to SRI24
+hd-bet==2.0.1           # skull-stripping of IXI (pulls nnunetv2)

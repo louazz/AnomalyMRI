@@ -1,0 +1,18 @@
+{
+ "model": "vae",
+ "seed": 0,
+ "best_epoch": 99,
+ "val_recon": 0.008898763518140774,
+ "thr_best": 0.0385,
+ "thr_unsup": 0.0757,
+ "brats_val_best_dice": 0.26028364487212835,
+ "auroc": 0.690993983832827,
+ "auprc": 0.18484376223166887,
+ "dice_best": 0.23757390848007795,
+ "dice_unsup": 0.18155693390989822,
+ "dice_best_subj": 0.22414363096000903,
+ "dice_unsup_subj": 0.14420447622404006,
+ "fp_pct_ixi_test_unsup": 1.0503560557952965,
+ "fp_pct_ixi_test_best": 14.57422285855052,
+ "brats_test_normal_flagged_pct_unsup": 4.039351801977579
+}

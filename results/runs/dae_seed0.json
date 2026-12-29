@@ -1,0 +1,18 @@
+{
+ "model": "dae",
+ "seed": 0,
+ "best_epoch": 95,
+ "val_recon": 0.00017374468797987157,
+ "thr_best": 0.1154,
+ "thr_unsup": 0.0669,
+ "brats_val_best_dice": 0.5991202901689043,
+ "auroc": 0.9024323234627426,
+ "auprc": 0.6950608157091063,
+ "dice_best": 0.6389956486370922,
+ "dice_unsup": 0.48346236584225377,
+ "dice_best_subj": 0.6098679266906294,
+ "dice_unsup_subj": 0.46883149868005614,
+ "fp_pct_ixi_test_unsup": 0.9497652168731086,
+ "fp_pct_ixi_test_best": 0.11294110323587363,
+ "brats_test_normal_flagged_pct_unsup": 13.924978970339543
+}

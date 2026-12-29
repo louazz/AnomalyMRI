@@ -1,0 +1,16 @@
+data/
+paper/
+poster/
+.venv/
+__pycache__/
+.pytest_cache/
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.nav
+*.out
+*.snm
+*.toc
+7-12-25-537.pdf
+linkedin/
